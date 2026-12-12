@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://galdinoth.github.io/flowkey-docs/sitemap.xml

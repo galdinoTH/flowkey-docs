@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Recuperar o acesso · FlowKey | Flow Machining</title>
+  <meta name="description" content="Redefina a senha mestra com as três chaves que pertencem ao seu cofre ou backup.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://galdinoth.github.io/flowkey-docs/pt-BR/recovery/">
+  <link rel="alternate" hreflang="pt-BR" href="https://galdinoth.github.io/flowkey-docs/pt-BR/recovery/">
+  <link rel="alternate" hreflang="en" href="https://galdinoth.github.io/flowkey-docs/en/recovery/">
+  <link rel="icon" href="../../assets/flowkey.png" type="image/png">
+  <script src="../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/app.js" defer></script>
+</head>
+<body data-locale="pt-BR">
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+  <header>
+    <a class="brand" href="../overview/"><img src="../../assets/flowkey.png" alt="" width="40" height="40"><span>FlowKey<small>Flow Machining</small></span></a>
+    <nav class="top-nav" aria-label="Documentação">
+      <a href="../overview/">Documentação</a>
+      <a aria-current="page" href="../recovery/">Recuperação</a>
+    </nav>
+    <div class="preferences">
+    <div class="preference-dropdown">
+      <button class="preference-icon" type="button" aria-label="Idioma" title="Idioma" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></button>
+      <div class="preference-menu" id="language-menu" role="menu" aria-label="Idioma" hidden>
+        <a role="menuitemradio" aria-checked="true" tabindex="-1" lang="pt-BR" hreflang="pt-BR" href="../../pt-BR/recovery/">Português (Brasil)<span class="selection-mark" aria-hidden="true">✓</span></a><a role="menuitemradio" aria-checked="false" tabindex="-1" lang="en" hreflang="en" href="../../en/recovery/">English<span class="selection-mark" aria-hidden="true">✓</span></a>
+      </div>
+    </div>
+    <div class="preference-dropdown">
+      <button class="preference-icon" id="theme" type="button" aria-label="Tema" data-label="Tema" data-themes="[&quot;Sistema&quot;,&quot;Claro&quot;,&quot;Escuro&quot;]" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu">
+        <span data-theme-icon="system"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></span><span data-theme-icon="light"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span data-theme-icon="dark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 4a9 9 0 1 0 10 10Z"/></svg></span>
+      </button>
+      <div class="preference-menu" id="theme-menu" role="menu" aria-label="Tema" hidden>
+        <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="system"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>Sistema<span class="selection-mark" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="light"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Claro<span class="selection-mark" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="dark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 4a9 9 0 1 0 10 10Z"/></svg>Escuro<span class="selection-mark" aria-hidden="true">✓</span></button>
+      </div>
+    </div>
+    <button class="menu-button" aria-expanded="false" aria-controls="sidebar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> <span class="sr-only">Menu</span></button>
+  </div>
+  </header>
+  <div class="layout">
+    <aside id="sidebar">
+      <button class="search-trigger" aria-haspopup="dialog" aria-label="Buscar na documentação"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg> Buscar</span><kbd>/</kbd></button>
+      <nav aria-label="Documentação"><div class="nav-group"><p>Comece aqui</p>
+    <a href="../overview/">Visão geral</a><a href="../quickstart/">Criar o primeiro cofre</a><a href="../keys/">Senhas e chaves</a>
+  </div><div class="nav-group"><p>Proteja o cofre</p>
+    <a href="../backup/">Backup e restauração</a><a aria-current="page" href="../recovery/">Recuperar o acesso</a><a href="../device/">Desbloqueio pelo dispositivo</a><a href="../security/">Segurança e privacidade</a><a href="../privacy/">Política de privacidade</a>
+  </div><div class="nav-group"><p>Recursos e suporte</p>
+    <a href="../mcp/">Agentes MCP</a><a href="../troubleshooting/">Solução de problemas</a>
+  </div></nav>
+      <div class="sidebar-footer"><span class="status-dot"></span> FlowKey <strong>v1.0.0</strong></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="eyebrow">Proteja o cofre</div>
+      <h1>Recuperar o acesso</h1>
+      <p class="lead">Redefina a senha mestra com as três chaves que pertencem ao seu cofre ou backup.</p>
+      
+      <div class="prose"><section aria-labelledby="forgot">
+    <h2 id="forgot" aria-label="Esqueci a senha mestra">Esqueci a senha mestra<a class="anchor" href="#forgot" aria-label="Link para a seção · Esqueci a senha mestra">#</a></h2>
+    <div><ol><li>Se o cofre está neste computador, escolha <strong>Esqueceu a senha mestra?</strong> e confirme uma nova senha forte.</li><li>Se você guardou o arquivo <code>.flowkeys</code>, digite a senha dele e clique em <strong>Escolher arquivo de recuperação</strong>. Se anotou as partes, escolha <strong>Digitar três chaves</strong>, informe-as em ordem e clique em <strong>Redefinir senha mestra</strong>.</li><li>Guarde o novo kit. A recuperação desativa a verificação do dispositivo e invalida os tokens MCP. Reconfigure o que precisar e salve um novo backup.</li></ol>Se tem apenas um backup, siga a <a href="../backup/#with-kit">restauração com as chaves</a>.</div>
+  </section><section aria-labelledby="replace">
+    <h2 id="replace" aria-label="Perdi o kit ou a senha dele">Perdi o kit ou a senha dele<a class="anchor" href="#replace" aria-label="Link para a seção · Perdi o kit ou a senha dele">#</a></h2>
+    <div>Se ainda consegue abrir o cofre e sabe a senha mestra, escolha <strong>Segurança → Gerar novas chaves de recuperação</strong>. Trocar a senha mestra também gera um novo conjunto. Guarde o kit anterior para os backups que dependem dele. O arquivo <code>.flowkeys</code> contém as chaves de recuperação e não inclui suas entradas.</div>
+  </section><section aria-labelledby="legacy">
+    <h2 id="legacy" aria-label="Tenho arquivos da versão 0.1">Tenho arquivos da versão 0.1<a class="anchor" href="#legacy" aria-label="Link para a seção · Tenho arquivos da versão 0.1">#</a></h2>
+    <div>Os cofres v1 e v2 continuam legíveis. Marque a opção de arquivo antigo apenas para um <code>.flowkeys</code> sem criptografia. Após abrir o cofre, renove o kit, salve-o com senha e teste um novo backup. Cópias antigas continuam sujeitas às condições da época.<blockquote>Sem uma forma válida de acesso, a Flow Machining não consegue recuperar suas senhas.</blockquote></div>
+  </section></div>
+      <nav class="pagination" aria-label="Documentação">
+        <a href="../backup/"><small>← Anterior</small>Backup e restauração</a>
+        <a href="../device/"><small>Próximo →</small>Desbloqueio pelo dispositivo</a>
+      </nav>
+      <footer>Flow Machining <a href="../privacy/">Política de privacidade</a> <a href="../troubleshooting/#support">Suporte</a> <span>Documentação de uso · v1.0.0</span></footer>
+    </main>
+    <aside class="toc"><p>Nesta página</p>
+      <a href="#forgot">Esqueci a senha mestra</a><a href="#replace">Perdi o kit ou a senha dele</a><a href="#legacy">Tenho arquivos da versão 0.1</a>
+      <div class="toc-note">FlowKey v1.0.0<br><span>Versão em desenvolvimento, sem assinatura digital. Use apenas dados de teste.</span></div>
+    </aside>
+  </div>
+  <dialog aria-labelledby="search-label">
+    <div class="search-head">
+      <label id="search-label" for="search-input">Buscar na documentação</label>
+      <button class="close-search" aria-label="Fechar">×</button>
+    </div>
+    <input id="search-input" type="search" placeholder="Buscar na documentação" autocomplete="off" spellcheck="false">
+    <p id="search-status" role="status" data-empty="Nenhum resultado encontrado."></p>
+    <div id="search-results"></div>
+  </dialog>
+</body></html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Solução de problemas · FlowKey | Flow Machining</title>
+  <meta name="description" content="Encontre o procedimento correto para uma falha de acesso, um arquivo antigo ou um agente desconectado.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://galdinoth.github.io/flowkey-docs/pt-BR/troubleshooting/">
+  <link rel="alternate" hreflang="pt-BR" href="https://galdinoth.github.io/flowkey-docs/pt-BR/troubleshooting/">
+  <link rel="alternate" hreflang="en" href="https://galdinoth.github.io/flowkey-docs/en/troubleshooting/">
+  <link rel="icon" href="../../assets/flowkey.png" type="image/png">
+  <script src="../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/app.js" defer></script>
+</head>
+<body data-locale="pt-BR">
+  <a class="skip" href="#main">Ir para o conteúdo</a>
+  <header>
+    <a class="brand" href="../overview/"><img src="../../assets/flowkey.png" alt="" width="40" height="40"><span>FlowKey<small>Flow Machining</small></span></a>
+    <nav class="top-nav" aria-label="Documentação">
+      <a href="../overview/">Documentação</a>
+      <a href="../recovery/">Recuperação</a>
+    </nav>
+    <div class="preferences">
+    <div class="preference-dropdown">
+      <button class="preference-icon" type="button" aria-label="Idioma" title="Idioma" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></button>
+      <div class="preference-menu" id="language-menu" role="menu" aria-label="Idioma" hidden>
+        <a role="menuitemradio" aria-checked="true" tabindex="-1" lang="pt-BR" hreflang="pt-BR" href="../../pt-BR/troubleshooting/">Português (Brasil)<span class="selection-mark" aria-hidden="true">✓</span></a><a role="menuitemradio" aria-checked="false" tabindex="-1" lang="en" hreflang="en" href="../../en/troubleshooting/">English<span class="selection-mark" aria-hidden="true">✓</span></a>
+      </div>
+    </div>
+    <div class="preference-dropdown">
+      <button class="preference-icon" id="theme" type="button" aria-label="Tema" data-label="Tema" data-themes="[&quot;Sistema&quot;,&quot;Claro&quot;,&quot;Escuro&quot;]" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu">
+        <span data-theme-icon="system"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></span><span data-theme-icon="light"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span data-theme-icon="dark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 4a9 9 0 1 0 10 10Z"/></svg></span>
+      </button>
+      <div class="preference-menu" id="theme-menu" role="menu" aria-label="Tema" hidden>
+        <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="system"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>Sistema<span class="selection-mark" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="light"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Claro<span class="selection-mark" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="dark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 4a9 9 0 1 0 10 10Z"/></svg>Escuro<span class="selection-mark" aria-hidden="true">✓</span></button>
+      </div>
+    </div>
+    <button class="menu-button" aria-expanded="false" aria-controls="sidebar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> <span class="sr-only">Menu</span></button>
+  </div>
+  </header>
+  <div class="layout">
+    <aside id="sidebar">
+      <button class="search-trigger" aria-haspopup="dialog" aria-label="Buscar na documentação"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg> Buscar</span><kbd>/</kbd></button>
+      <nav aria-label="Documentação"><div class="nav-group"><p>Comece aqui</p>
+    <a href="../overview/">Visão geral</a><a href="../quickstart/">Criar o primeiro cofre</a><a href="../keys/">Senhas e chaves</a>
+  </div><div class="nav-group"><p>Proteja o cofre</p>
+    <a href="../backup/">Backup e restauração</a><a href="../recovery/">Recuperar o acesso</a><a href="../device/">Desbloqueio pelo dispositivo</a><a href="../security/">Segurança e privacidade</a><a href="../privacy/">Política de privacidade</a>
+  </div><div class="nav-group"><p>Recursos e suporte</p>
+    <a href="../mcp/">Agentes MCP</a><a aria-current="page" href="../troubleshooting/">Solução de problemas</a>
+  </div></nav>
+      <div class="sidebar-footer"><span class="status-dot"></span> FlowKey <strong>v1.0.0</strong></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="eyebrow">Recursos e suporte</div>
+      <h1>Solução de problemas</h1>
+      <p class="lead">Encontre o procedimento correto para uma falha de acesso, um arquivo antigo ou um agente desconectado.</p>
+      
+      <div class="prose"><section aria-labelledby="empty">
+    <h2 id="empty" aria-label="O aplicativo pede para criar outro cofre">O aplicativo pede para criar outro cofre<a class="anchor" href="#empty" aria-label="Link para a seção · O aplicativo pede para criar outro cofre">#</a></h2>
+    <div>Confirme que entrou no mesmo usuário do sistema e verifique o caminho da instalação.<ul><li><strong>Windows, Microsoft Store (MSIX)</strong> — <code>%USERPROFILE%\.flowkey\local.vault</code></li><li><strong>Windows, instalação clássica</strong> — <code>%APPDATA%\FlowKey\local.vault</code></li><li><strong>macOS</strong> — <code>~/Library/Application Support/FlowKey/local.vault</code></li><li><strong>Linux</strong> — <code>$XDG_CONFIG_HOME/FlowKey/local.vault</code>, normalmente <code>~/.config/FlowKey/local.vault</code></li></ul>O vínculo do dispositivo, quando existe, fica em <code>local.vault.device</code> na mesma pasta do cofre. A versão da Store também mantém o estado do Electron em <code>%USERPROFILE%\.flowkey-session</code>. As duas pastas da Store permanecem após a desinstalação. Preserve os originais e o backup. Ao mudar de computador, <a href="../backup/#restore">restaure um backup</a>. Não copie o vínculo nem a pasta de sessão para o outro computador.</div>
+  </section><section aria-labelledby="hello">
+    <h2 id="hello" aria-label="O Windows Hello não abre a cópia da Store">O Windows Hello não abre a cópia da Store<a class="anchor" href="#hello" aria-label="Link para a seção · O Windows Hello não abre a cópia da Store">#</a></h2>
+    <div>Após a <a href="../quickstart/#msix">cópia inicial</a>, selecione <strong>Reconfigurar desbloqueio pelo dispositivo</strong> na versão da Store. Digite a senha mestra, escolha <strong>Desbloquear cofre</strong> e confirme com o Windows Hello. Isso mantém o vínculo da instalação clássica intacto. Se o botão não aparecer, verifique se o Windows Hello está disponível para seu usuário ou consulte as <a href="../device/#unavailable">opções de recuperação</a>.</div>
+  </section><section aria-labelledby="conflict">
+    <h2 id="conflict" aria-label="Há duas instalações com dados independentes">Há duas instalações com dados independentes<a class="anchor" href="#conflict" aria-label="Link para a seção · Há duas instalações com dados independentes">#</a></h2>
+    <div>Esse aviso aparece quando o cofre clássico mudou ou a origem da cópia não pôde ser confirmada. <strong>Usar cofre da Store</strong> abre apenas a cópia da Store. Se tiver dúvidas, cancele e verifique os caminhos. Faça um backup de cada cofre em arquivos diferentes antes de editar qualquer um deles. O FlowKey não mescla as alterações.</div>
+  </section><section aria-labelledby="mismatch">
+    <h2 id="mismatch" aria-label="O backup ou o kit foi recusado">O backup ou o kit foi recusado<a class="anchor" href="#mismatch" aria-label="Link para a seção · O backup ou o kit foi recusado">#</a></h2>
+    <div>Verifique a data da cópia. Alterar a senha mestra ou gerar novas chaves muda o conjunto exigido para as cópias seguintes. Para o <code>.vault</code>, use a senha mestra da época ou seu kit correspondente. Para o <code>.flowkeys</code>, use a senha própria do arquivo. Se digitou as chaves, confira a ordem das três partes. Preserve os arquivos originais.</div>
+  </section><section aria-labelledby="agent">
+    <h2 id="agent" aria-label="O agente responde UNAVAILABLE">O agente responde UNAVAILABLE<a class="anchor" href="#agent" aria-label="Link para a seção · O agente responde UNAVAILABLE">#</a></h2>
+    <div>Confirme que o cliente e o FlowKey estão na mesma sessão do sistema e desbloqueie o cofre. Se a cópia do token falhar, o agente fica desativado e o token anterior continua inválido. Nesse caso, ou após restaurar ou recuperar o cofre, gere um novo token e atualize o cliente. Em seguida, <a href="../mcp/#setup">ative o agente</a>. Se a criação de uma chave foi interrompida, consulte o nome antes de repetir.</div>
+  </section><section aria-labelledby="support">
+    <h2 id="support" aria-label="Fale com o suporte">Fale com o suporte<a class="anchor" href="#support" aria-label="Link para a seção · Fale com o suporte">#</a></h2>
+    <div>Escreva para <a href="mailto:thalyson.galdino@hotmail.com">thalyson.galdino@hotmail.com</a>. Informe a versão do FlowKey, o sistema operacional, o tipo de instalação e a etapa em que o problema ocorreu. Remova dados pessoais da mensagem de erro. Não envie senhas, tokens, códigos, kits de recuperação ou capturas de tela com dados privados. Nunca anexe o cofre, o vínculo do dispositivo ou arquivos de sessão. Consulte a <a href="../privacy/#contact">política de privacidade</a>.</div>
+  </section></div>
+      <nav class="pagination" aria-label="Documentação">
+        <a href="../mcp/"><small>← Anterior</small>Agentes MCP</a>
+        
+      </nav>
+      <footer>Flow Machining <a href="../privacy/">Política de privacidade</a> <a href="../troubleshooting/#support">Suporte</a> <span>Documentação de uso · v1.0.0</span></footer>
+    </main>
+    <aside class="toc"><p>Nesta página</p>
+      <a href="#empty">O aplicativo pede para criar outro cofre</a><a href="#hello">O Windows Hello não abre a cópia da Store</a><a href="#conflict">Há duas instalações com dados independentes</a><a href="#mismatch">O backup ou o kit foi recusado</a><a href="#agent">O agente responde UNAVAILABLE</a><a href="#support">Fale com o suporte</a>
+      <div class="toc-note">FlowKey v1.0.0<br><span>Versão em desenvolvimento, sem assinatura digital. Use apenas dados de teste.</span></div>
+    </aside>
+  </div>
+  <dialog aria-labelledby="search-label">
+    <div class="search-head">
+      <label id="search-label" for="search-input">Buscar na documentação</label>
+      <button class="close-search" aria-label="Fechar">×</button>
+    </div>
+    <input id="search-input" type="search" placeholder="Buscar na documentação" autocomplete="off" spellcheck="false">
+    <p id="search-status" role="status" data-empty="Nenhum resultado encontrado."></p>
+    <div id="search-results"></div>
+  </dialog>
+</body></html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Troubleshooting · FlowKey | Flow Machining</title>
+  <meta name="description" content="Find the next step for an access issue, an old file or a disconnected agent.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://galdinoth.github.io/flowkey-docs/en/troubleshooting/">
+  <link rel="alternate" hreflang="pt-BR" href="https://galdinoth.github.io/flowkey-docs/pt-BR/troubleshooting/">
+  <link rel="alternate" hreflang="en" href="https://galdinoth.github.io/flowkey-docs/en/troubleshooting/">
+  <link rel="icon" href="../../assets/flowkey.png" type="image/png">
+  <script src="../../assets/theme.js"></script>
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/app.js" defer></script>
+</head>
+<body data-locale="en">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="../overview/"><img src="../../assets/flowkey.png" alt="" width="40" height="40"><span>FlowKey<small>Flow Machining</small></span></a>
+    <nav class="top-nav" aria-label="Documentation">
+      <a href="../overview/">Documentation</a>
+      <a href="../recovery/">Recovery</a>
+    </nav>
+    <div class="preferences">
+    <div class="preference-dropdown">
+      <button class="preference-icon" type="button" aria-label="Language" title="Language" aria-haspopup="menu" aria-expanded="false" aria-controls="language-menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></button>
+      <div class="preference-menu" id="language-menu" role="menu" aria-label="Language" hidden>
+        <a role="menuitemradio" aria-checked="false" tabindex="-1" lang="pt-BR" hreflang="pt-BR" href="../../pt-BR/troubleshooting/">Português (Brasil)<span class="selection-mark" aria-hidden="true">✓</span></a><a role="menuitemradio" aria-checked="true" tabindex="-1" lang="en" hreflang="en" href="../../en/troubleshooting/">English<span class="selection-mark" aria-hidden="true">✓</span></a>
+      </div>
+    </div>
+    <div class="preference-dropdown">
+      <button class="preference-icon" id="theme" type="button" aria-label="Theme" data-label="Theme" data-themes="[&quot;System&quot;,&quot;Light&quot;,&quot;Dark&quot;]" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu">
+        <span data-theme-icon="system"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></span><span data-theme-icon="light"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span data-theme-icon="dark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 4a9 9 0 1 0 10 10Z"/></svg></span>
+      </button>
+      <div class="preference-menu" id="theme-menu" role="menu" aria-label="Theme" hidden>
+        <button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="system"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>System<span class="selection-mark" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="light"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Light<span class="selection-mark" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" tabindex="-1" data-theme-choice="dark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A9 9 0 0 1 10 4a9 9 0 1 0 10 10Z"/></svg>Dark<span class="selection-mark" aria-hidden="true">✓</span></button>
+      </div>
+    </div>
+    <button class="menu-button" aria-expanded="false" aria-controls="sidebar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg> <span class="sr-only">Menu</span></button>
+  </div>
+  </header>
+  <div class="layout">
+    <aside id="sidebar">
+      <button class="search-trigger" aria-haspopup="dialog" aria-label="Search documentation"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg> Search docs</span><kbd>/</kbd></button>
+      <nav aria-label="Documentation"><div class="nav-group"><p>Get started</p>
+    <a href="../overview/">Overview</a><a href="../quickstart/">Create your first vault</a><a href="../keys/">Passwords and keys</a>
+  </div><div class="nav-group"><p>Protect your vault</p>
+    <a href="../backup/">Backup and restore</a><a href="../recovery/">Recover access</a><a href="../device/">Device unlock</a><a href="../security/">Security and privacy</a><a href="../privacy/">Privacy policy</a>
+  </div><div class="nav-group"><p>Tools and support</p>
+    <a href="../mcp/">MCP agents</a><a aria-current="page" href="../troubleshooting/">Troubleshooting</a>
+  </div></nav>
+      <div class="sidebar-footer"><span class="status-dot"></span> FlowKey <strong>v1.0.0</strong></div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="eyebrow">Tools and support</div>
+      <h1>Troubleshooting</h1>
+      <p class="lead">Find the next step for an access issue, an old file or a disconnected agent.</p>
+      
+      <div class="prose"><section aria-labelledby="empty">
+    <h2 id="empty" aria-label="The app asks me to create another vault">The app asks me to create another vault<a class="anchor" href="#empty" aria-label="Link to section · The app asks me to create another vault">#</a></h2>
+    <div>Check that you signed in to the same operating system account and look up the path for your installation.<ul><li><strong>Windows, Microsoft Store (MSIX)</strong> — <code>%USERPROFILE%\.flowkey\local.vault</code></li><li><strong>Windows, classic installation</strong> — <code>%APPDATA%\FlowKey\local.vault</code></li><li><strong>macOS</strong> — <code>~/Library/Application Support/FlowKey/local.vault</code></li><li><strong>Linux</strong> — <code>$XDG_CONFIG_HOME/FlowKey/local.vault</code>, usually <code>~/.config/FlowKey/local.vault</code></li></ul>If device verification is set up, the <code>local.vault.device</code> binding file sits next to your vault. The Store version also keeps local Electron state in <code>%USERPROFILE%\.flowkey-session</code>. Both Store folders remain after uninstall. Keep your original files and backup intact. On a new computer, <a href="../backup/#restore">restore a backup</a>. Do not copy the binding or session folder to the other computer.</div>
+  </section><section aria-labelledby="hello">
+    <h2 id="hello" aria-label="Windows Hello won’t unlock the Store copy">Windows Hello won’t unlock the Store copy<a class="anchor" href="#hello" aria-label="Link to section · Windows Hello won’t unlock the Store copy">#</a></h2>
+    <div>After the <a href="../quickstart/#msix">initial copy</a>, select <strong>Set up device unlock again</strong> in the Store version. Enter your master password, select <strong>Unlock vault</strong> and confirm with Windows Hello. The classic installation keeps its original binding. If the button is missing, check that Windows Hello is available for your account or see <a href="../device/#unavailable">recovery options</a>.</div>
+  </section><section aria-labelledby="conflict">
+    <h2 id="conflict" aria-label="Two installations have independent data">Two installations have independent data<a class="anchor" href="#conflict" aria-label="Link to section · Two installations have independent data">#</a></h2>
+    <div>This warning appears if the classic vault changed or FlowKey could not verify the origin of the copy. <strong>Use Store vault</strong> opens only the Store copy. If unsure, cancel and check the paths. Back up each vault to a different file before editing either one. FlowKey does not merge changes.</div>
+  </section><section aria-labelledby="mismatch">
+    <h2 id="mismatch" aria-label="My backup or kit was rejected">My backup or kit was rejected<a class="anchor" href="#mismatch" aria-label="Link to section · My backup or kit was rejected">#</a></h2>
+    <div>Check the date of the copy. Changing your master password or generating new keys changes which kit later copies require. Use the original master password or matching kit for the <code>.vault</code>. Use the separate file password for the <code>.flowkeys</code>. If you typed the keys, check all three parts in order. Keep the original files.</div>
+  </section><section aria-labelledby="agent">
+    <h2 id="agent" aria-label="The agent returns UNAVAILABLE">The agent returns UNAVAILABLE<a class="anchor" href="#agent" aria-label="Link to section · The agent returns UNAVAILABLE">#</a></h2>
+    <div>Check that the client and FlowKey are in the same system session and unlock the vault. If copying a token fails, the agent stays disabled and any previous token remains invalid. In that case, or after restoring or recovering the vault, issue a new token and update the client. Then <a href="../mcp/#setup">enable the agent</a>. If key creation was interrupted, look up the key by name before trying again.</div>
+  </section><section aria-labelledby="support">
+    <h2 id="support" aria-label="Contact support">Contact support<a class="anchor" href="#support" aria-label="Link to section · Contact support">#</a></h2>
+    <div>Email <a href="mailto:thalyson.galdino@hotmail.com">thalyson.galdino@hotmail.com</a>. Include your FlowKey version, operating system, installation type and the step where the problem occurred. Remove personal data from any error message. Do not send passwords, tokens, codes, recovery kits, vault files, device bindings, session files or screenshots containing private data. See the <a href="../privacy/#contact">privacy policy</a>.</div>
+  </section></div>
+      <nav class="pagination" aria-label="Documentation">
+        <a href="../mcp/"><small>← Previous</small>MCP agents</a>
+        
+      </nav>
+      <footer>Flow Machining <a href="../privacy/">Privacy policy</a> <a href="../troubleshooting/#support">Support</a> <span>User documentation · v1.0.0</span></footer>
+    </main>
+    <aside class="toc"><p>On this page</p>
+      <a href="#empty">The app asks me to create another vault</a><a href="#hello">Windows Hello won’t unlock the Store copy</a><a href="#conflict">Two installations have independent data</a><a href="#mismatch">My backup or kit was rejected</a><a href="#agent">The agent returns UNAVAILABLE</a><a href="#support">Contact support</a>
+      <div class="toc-note">FlowKey v1.0.0<br><span>This development build is unsigned. Use test data only.</span></div>
+    </aside>
+  </div>
+  <dialog aria-labelledby="search-label">
+    <div class="search-head">
+      <label id="search-label" for="search-input">Search documentation</label>
+      <button class="close-search" aria-label="Close">×</button>
+    </div>
+    <input id="search-input" type="search" placeholder="Search documentation" autocomplete="off" spellcheck="false">
+    <p id="search-status" role="status" data-empty="No results found."></p>
+    <div id="search-results"></div>
+  </dialog>
+</body></html>
