@@ -51,7 +51,7 @@
   </div><div class="nav-group"><p>Tools and support</p>
     <a href="../mcp/">MCP agents</a><a href="../troubleshooting/">Troubleshooting</a>
   </div></nav>
-      <div class="sidebar-footer"><span class="status-dot"></span> FlowKey <strong>v1.0.0</strong></div>
+      <div class="sidebar-footer"><span class="status-dot"></span> FlowKey <strong>v1.0.1</strong></div>
     </aside>
     <main id="main" tabindex="-1">
       <div class="eyebrow">Get started</div>
@@ -63,7 +63,7 @@
     <div>FlowKey is in development for Windows, macOS and Linux. Use test data with this unsigned build. The app starts in English. You can change the language at the top of the form.<blockquote>Already have a <code>.vault</code> file? Choose <a href="../backup/#restore">Restore a backup</a> before creating a vault in this profile.</blockquote></div>
   </section><section aria-labelledby="msix">
     <h2 id="msix" aria-label="Already using classic FlowKey on Windows?">Already using classic FlowKey on Windows?<a class="anchor" href="#msix" aria-label="Link to section · Already using classic FlowKey on Windows?">#</a></h2>
-    <div><ol><li>In classic FlowKey, <a href="../backup/#save">save a backup</a> and close the app.</li><li>When you first open the Microsoft Store version (MSIX), if FlowKey finds your classic vault, check the <a href="../troubleshooting/#empty">source and destination paths</a>. Select <strong>Copy and continue</strong> to copy your vault and any device binding in encrypted form. Canceling closes the app without copying the files.</li><li>If you used Windows Hello, select <strong>Set up device unlock again</strong>. Enter your master password, select <strong>Unlock vault</strong> and confirm with Windows Hello. This sets up device unlock only for the Store copy. If the button is missing, see <a href="../troubleshooting/#hello">Windows Hello troubleshooting</a>.</li><li>Check the entries in the copy before making changes. Keep the original and your backup intact. If the copy is correct, skip the creation steps below.</li></ol><blockquote>The original stays intact. The two installations do not sync. Changing your master password, replacing recovery keys or revoking MCP tokens in one installation does not invalidate credentials in the other.</blockquote></div>
+    <div><ol><li>In classic FlowKey, <a href="../backup/#save">save a backup</a> and close the app.</li><li>When you first open the Microsoft Store version (MSIX), if FlowKey finds your classic vault, check the <a href="../troubleshooting/#empty">source and destination paths</a>. Select <strong>Copy and continue</strong> to copy your vault and any device binding in encrypted form. Canceling closes the app without copying the files.</li><li>If you used Windows Hello and it’s available, version 1.0.1 opens <strong>Set up Windows Hello again</strong> automatically. In version 1.0.0, select <strong>Set up device unlock again</strong>. Enter the Store copy’s master password, select <strong>Unlock vault</strong> and confirm when Windows Hello prompts you. This updates only the copy’s device binding. See <a href="../troubleshooting/#hello">Windows Hello troubleshooting</a> if you need help.</li><li>Check the entries in the copy before making changes. Keep the original and your backup intact. If the copy is correct, skip the creation steps below.</li></ol><blockquote>The original stays intact. The two installations do not sync. Changing your master password, replacing recovery keys or revoking MCP tokens in one installation does not invalidate credentials in the other.</blockquote></div>
   </section><section aria-labelledby="master">
     <h2 id="master" aria-label="Choose a master password">Choose a master password<a class="anchor" href="#master" aria-label="Link to section · Choose a master password">#</a></h2>
     <div>Choose a long, unique passphrase with at least 16 characters. Avoid predictable phrases and patterns. You can select <strong>Suggest a strong password</strong> to fill both fields. Store the password safely outside the vault and select <strong>Create vault</strong>.</div>
@@ -78,11 +78,11 @@
         <a href="../overview/"><small>← Previous</small>Overview</a>
         <a href="../keys/"><small>Next →</small>Passwords and keys</a>
       </nav>
-      <footer>Flow Machining <a href="../privacy/">Privacy policy</a> <a href="../troubleshooting/#support">Support</a> <span>User documentation · v1.0.0</span></footer>
+      <footer>Flow Machining <a href="../privacy/">Privacy policy</a> <a href="../troubleshooting/#support">Support</a> <span>User documentation · v1.0.1</span></footer>
     </main>
     <aside class="toc"><p>On this page</p>
       <a href="#before">Before you start</a><a href="#msix">Already using classic FlowKey on Windows?</a><a href="#master">Choose a master password</a><a href="#kit">Store the keys in order</a><a href="#test">Check access</a>
-      <div class="toc-note">FlowKey v1.0.0<br><span>This development build is unsigned. Use test data only.</span></div>
+      <div class="toc-note">FlowKey v1.0.1<br><span>This development build is unsigned. Use test data only.</span></div>
     </aside>
   </div>
   <dialog aria-labelledby="search-label">

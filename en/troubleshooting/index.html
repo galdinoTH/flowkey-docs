@@ -51,7 +51,7 @@
   </div><div class="nav-group"><p>Tools and support</p>
     <a href="../mcp/">MCP agents</a><a aria-current="page" href="../troubleshooting/">Troubleshooting</a>
   </div></nav>
-      <div class="sidebar-footer"><span class="status-dot"></span> FlowKey <strong>v1.0.0</strong></div>
+      <div class="sidebar-footer"><span class="status-dot"></span> FlowKey <strong>v1.0.1</strong></div>
     </aside>
     <main id="main" tabindex="-1">
       <div class="eyebrow">Tools and support</div>
@@ -63,7 +63,7 @@
     <div>Check that you signed in to the same operating system account and look up the path for your installation.<ul><li><strong>Windows, Microsoft Store (MSIX)</strong> — <code>%USERPROFILE%\.flowkey\local.vault</code></li><li><strong>Windows, classic installation</strong> — <code>%APPDATA%\FlowKey\local.vault</code></li><li><strong>macOS</strong> — <code>~/Library/Application Support/FlowKey/local.vault</code></li><li><strong>Linux</strong> — <code>$XDG_CONFIG_HOME/FlowKey/local.vault</code>, usually <code>~/.config/FlowKey/local.vault</code></li></ul>If device verification is set up, the <code>local.vault.device</code> binding file sits next to your vault. The Store version also keeps local Electron state in <code>%USERPROFILE%\.flowkey-session</code>. Both Store folders remain after uninstall. Keep your original files and backup intact. On a new computer, <a href="../backup/#restore">restore a backup</a>. Do not copy the binding or session folder to the other computer.</div>
   </section><section aria-labelledby="hello">
     <h2 id="hello" aria-label="Windows Hello won’t unlock the Store copy">Windows Hello won’t unlock the Store copy<a class="anchor" href="#hello" aria-label="Link to section · Windows Hello won’t unlock the Store copy">#</a></h2>
-    <div>After the <a href="../quickstart/#msix">initial copy</a>, select <strong>Set up device unlock again</strong> in the Store version. Enter your master password, select <strong>Unlock vault</strong> and confirm with Windows Hello. The classic installation keeps its original binding. If the button is missing, check that Windows Hello is available for your account or see <a href="../device/#unavailable">recovery options</a>.</div>
+    <div>In version 1.0.0, select <strong>Set up device unlock again</strong> on the unlock screen.<p>In version 1.0.1, when Windows Hello is available, <strong>Set up Windows Hello again</strong> opens automatically if the vault and device binding from the <a href="../quickstart/#msix">initial copy</a> are unchanged. This includes copies made in version 1.0.0. The same form opens if quick unlock cannot read the local key.</p><ol><li>Enter the Store copy’s master password. Changing the password in the classic vault does not change the copy’s password.</li><li>Select <strong>Unlock vault</strong> and confirm in Windows Hello.</li></ol>If you closed the form, select <strong>Set up device unlock again</strong> to reopen it. If Windows Hello is unavailable, see the <a href="../device/#unavailable">recovery options</a>. Keep the original vault and your backup intact.</div>
   </section><section aria-labelledby="conflict">
     <h2 id="conflict" aria-label="Two installations have independent data">Two installations have independent data<a class="anchor" href="#conflict" aria-label="Link to section · Two installations have independent data">#</a></h2>
     <div>This warning appears if the classic vault changed or FlowKey could not verify the origin of the copy. <strong>Use Store vault</strong> opens only the Store copy. If unsure, cancel and check the paths. Back up each vault to a different file before editing either one. FlowKey does not merge changes.</div>
@@ -81,11 +81,11 @@
         <a href="../mcp/"><small>← Previous</small>MCP agents</a>
         
       </nav>
-      <footer>Flow Machining <a href="../privacy/">Privacy policy</a> <a href="../troubleshooting/#support">Support</a> <span>User documentation · v1.0.0</span></footer>
+      <footer>Flow Machining <a href="../privacy/">Privacy policy</a> <a href="../troubleshooting/#support">Support</a> <span>User documentation · v1.0.1</span></footer>
     </main>
     <aside class="toc"><p>On this page</p>
       <a href="#empty">The app asks me to create another vault</a><a href="#hello">Windows Hello won’t unlock the Store copy</a><a href="#conflict">Two installations have independent data</a><a href="#mismatch">My backup or kit was rejected</a><a href="#agent">The agent returns UNAVAILABLE</a><a href="#support">Contact support</a>
-      <div class="toc-note">FlowKey v1.0.0<br><span>This development build is unsigned. Use test data only.</span></div>
+      <div class="toc-note">FlowKey v1.0.1<br><span>This development build is unsigned. Use test data only.</span></div>
     </aside>
   </div>
   <dialog aria-labelledby="search-label">
